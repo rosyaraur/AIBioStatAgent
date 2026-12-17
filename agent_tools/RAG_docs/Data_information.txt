@@ -1,0 +1,27 @@
+Data information
+
+Survival in patients with advanced lung cancer from the North Central Cancer Treatment Group. Performance scores rate how well the patient can perform usual daily activities.
+ 
+Worldwide, lung cancer is the second most commonly diagnosed cancer, contributing 12.2% of the total number of
+new cases diagnosed in 2020.⁸ It is the most common cancer in men, contributing 15.4% of the overall cancer diagnoses.
+Lung cancer is grouped into two main types; small cell and cell (including adenocarcinoma and squamous cell carcinoma)
+lung cancer. Non-small cell lung cancer (NSCLC) is the most common type in the United States, accounting for 82% of all lung cancer diagnoses.⁹ The 5-year survival rates of this cancer for men and women are 18% and 25%, respectively. The survival rate for non-small cell lung cancer (NSCLS) is 26%, compared to 7% for small cell lung cancer.¹⁰ Like other cancers, lung cancer can be cured in several clinical ways, depending on the type or stage and how far it has spread; for instance, surgery, chemotherapy, radiation therapy, and targeted therapy. More details on the oncological information of lung cancer can be found in the references.
+
+The North Central Cancer Treatment Group (NCCTG) dataset records the lung cancer survivors' assessments for the
+performance status measured by the physician and by the patients. It evaluates how patients’ self-assessment can provide prognostic information complementary to the physician’s assessment. The dataset contains 228 patients, including 63 patients that are right-censored (patients who left the study before their death). It can be downloaded via Datxplore demos. Figure 1 shows a part of the NCCTG data set; “Inst” is the institute ID for the patient clinics, “time” is the period of the observation, “status” is the indication of the patient’s status (0 = censored, 1 = death), “ph.ecog” is the performance status assessed by the physician based on the eastern cooperative oncology group (ECOG) with a scale of 0 - 5 (0 = fully active, 5 = death), “ph.karno” is the Karnofsky performance status, assessed by the physician, on a scale from 0 (death) to 100 (completely healthy), “pat.karno” is the Karnofsky performance status, access by the patient, on a scale from 0 (death) to 100 (completely healthy), “meal.cal” is the average meal calories, consumed by the patient, and “wt.loss” is the amount of weight loss of the patient in last six months.
+
+Variable description
+inst:	Institution code
+time:	Survival time in days
+status:	censoring status 1=censored, 2=dead
+age:	Age in years
+sex:	Male=1 Female=2
+ph.ecog:	ECOG performance score (0=good 5=dead)
+ph.karno:	Karnofsky performance score (bad=0-good=100) rated by physician
+pat.karno:	Karnofsky performance score as rated by patient
+meal.cal:	Calories consumed at meals
+wt.loss:	Weight loss in last six months
+
+
+Reference 
+Loprinzi CL. Laurie JA. Wieand HS. Krook JE. Novotny PJ. Kugler JW. Bartel J. Law M. Bateman M. Klatt NE. et al. Prospective evaluation of prognostic variables from patient-completed questionnaires. North Central Cancer Treatment Group. Journal of Clinical Oncology. 12(3):601-7, 1994.

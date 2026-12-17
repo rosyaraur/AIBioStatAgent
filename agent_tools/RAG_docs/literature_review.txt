@@ -1,0 +1,174 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Bold;\f1\froman\fcharset0 Times-Roman;\f2\fswiss\fcharset0 Helvetica-Bold;
+\f3\fswiss\fcharset0 Helvetica;\f4\froman\fcharset0 Times-Italic;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red0\green0\blue233;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\cssrgb\c0\c0\c93333;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f0\b\fs36 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Literature Review: Lung Cancer Survival\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 Introduction
+\f1\b0  Lung cancer remains one of the leading causes of cancer-related mortality worldwide, often characterized by a poor prognosis due to late-stage diagnoses. Historically, the global 5-year survival rate for lung cancer has been remarkably low, typically hovering between 10% and 20% across most regions (Bi et al., 2023). While clinical advancements in detection and immunotherapy have begun to reshape the landscape, achieving consistently high survival rates across broad populations remains a significant challenge.\
+
+\f0\b Global Trends and Prognostic Factors
+\f1\b0  Recent systematic reviews of population-based cancer registries demonstrate that survival outcomes vary notably depending on specific demographic factors. Across various regions, a better overall prognosis is consistently observed in female patients and younger individuals (Bi et al., 2023). Furthermore, regional modeling studies point toward gradual but promising improvements over time. For example, recent population-based predictive modeling in Taiwan has indicated upward trends, projecting an increase in the 5-year survival rate to approximately 38.7% for recent cohorts, a shift largely driven by enhanced medical interventions and comprehensive public health tracking (Meng et al., 2024).\
+
+\f0\b Long-Term Survivorship
+\f1\b0  As localized detection and treatment modalities improve, the population of long-term lung cancer survivors continues to grow. However, reaching the 5-year survival milestone does not equate to a complete return to baseline health. Research indicates that for 5-year survivors of lung cancer, their ongoing survival relative to a demographically matched general population remains at approximately 60% (Sugimura & Yang, 2006). This persistent disparity highlights the complex, enduring medical challenges these patients face well after initial treatment. Consequently, multidisciplinary clinical approaches that incorporate epidemiology and basic science are necessary to optimize long-term management and intervention strategies for this specific survivor cohort (Sugimura & Yang, 2006).\
+
+\f0\b Conclusion
+\f1\b0  While the baseline 5-year survival rate for lung cancer has historically been among the lowest of all cancers, recent epidemiological data suggest a slow but steady upward trend in overall survival. Future progress will require a dual focus on early detection to improve initial survival statistics and comprehensive, long-term care to address the ongoing health disparities faced by lung cancer survivors.\
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f0\b\fs36 \cf0 Literature Review: Machine Learning in the Study of Cancer\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 Introduction
+\f1\b0  The integration of machine learning (ML) and artificial intelligence (AI) into oncology has fundamentally transformed cancer research and clinical practice. By leveraging massive amounts of high-dimensional clinical and molecular data, these computational models are improving the accuracy of cancer prognosis, prediction, and treatment selection (Zhang et al., 2023). Compared to traditional statistical evaluations, ML algorithms are uniquely capable of automating the extraction of complex patterns from diverse datasets, offering unprecedented precision in clinical decision-making.\
+
+\f0\b Diagnostics and Classification
+\f1\b0  In the realm of diagnostics, machine learning excels at identifying and classifying various forms of cancer. Advanced algorithms, such as Support Vector Machines (SVM) and deep neural networks, are routinely applied to complex multi-omics data, histopathological images, and transcriptomic profiles. These tools have demonstrated high efficacy in detecting malignancies and differentiating tumor subtypes, often matching or exceeding traditional pathologist-level evaluations (Zhang et al., 2023).\
+
+\f0\b Prognosis and Survival Prediction
+\f1\b0  Anticipating disease progression and patient survival is a critical challenge in oncology. Machine learning and deep learning techniques are increasingly utilized to predict cancer survival by synthesizing a wide array of patient assessments and clinical variables (P & C, 2022). These models provide highly individualized risk assessments, forecasting not only the likelihood of overall survival but also predicting specific outcomes like disease recurrence and the potential risk of severe toxicity from treatments like radiotherapy (Hrinivich et al., 2023).\
+
+\f0\b Interpretable ML and Implementation Challenges
+\f1\b0  Despite the immense promise of these technologies, the transition from computational research to clinical practice faces significant hurdles. A major challenge is the "black box" nature of complex deep learning models, which can hinder clinical trust and adoption. Consequently, there is a growing emphasis in the field on developing "explainable AI" (XAI) and interpretable machine learning models that allow clinicians to understand the rationale behind algorithm-driven predictions (Hrinivich et al., 2023). Furthermore, ensuring the reliability of these models requires rigorous external validation, as algorithms heavily depend on the quality, diversity, and volume of the datasets they are trained on to avoid critical issues like overfitting (Zhang et al., 2023).\
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f2\b\fs36 \cf0 \strokec2 Literature Review: Statistical Methodologies in Survival Analysis\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 Introduction
+\f3\b0 \
+Survival analysis encompasses a specialized suite of statistical methodologies designed to model "time-to-event" data, overcoming the mathematical limitations of standard regression models. Traditional hypothesis testing and regression fail when dealing with survival durations because the data is strictly positive, frequently right-skewed, and inherently prone to censoring. Consequently, survival methodologies are tailored to extract probabilistic insights even when the exact time-to-event for some subjects remains fundamentally unknown.\
+
+\f2\b The Kaplan-Meier Estimator and Censoring
+\f3\b0 \
+The foundational nonparametric technique for analyzing time-to-event data is the Kaplan-Meier (KM) estimator. The core advantage of the KM method is its ability to mathematically incorporate right-censored data\'97instances where subjects drop out or the target event has not occurred by the study's conclusion. By calculating survival probability as the cumulative product of conditional survival probabilities at each discrete event time, the KM formula constructs an empirical, step-function visualization of survival patterns without relying on strict assumptions about the underlying probability distribution. However, the KM estimator serves primarily as a descriptive tool; it cannot natively model the simultaneous effects of continuous, multiple confounding covariates on survival trajectories.\
+
+\f2\b Cox Proportional Hazards and Longitudinal Modeling
+\f3\b0 \
+To account for independent variables and continuous risk factors, researchers rely on semi-parametric methods such as the Cox proportional hazards (CPH) model. Modern clinical and biological frameworks frequently extend this by coupling the survival model with linear mixed-effects (LME) models. These joint models explicitly capture the continuous, longitudinal trajectories of time-varying covariates\'97often utilizing random intercepts and slopes\'97to evaluate how dynamic, ongoing changes in a subject's data directly influence the baseline hazard function and predict future survival probabilities.\
+
+\f2\b Simulation of Survival Trajectories
+\f3\b0 \
+Simulating realistic survival data is critical for validating new algorithmic models and benchmarking data science pipelines. Generating mathematically sound survival times that incorporate time-varying covariates requires complex distribution inversion techniques. Advanced simulation algorithms, such as those employing the Lambert W function, generate exact survival times for Cox models following Exponential or Weibull distributions by directly linking generated longitudinal LME trajectories to the survival hazard. Furthermore, novel deep learning approaches, such as Variational Autoencoders (VAEs), are increasingly used to conditionally generate synthetic survival data, mapping interpretable feature trajectories as subjects progress toward the event of interest.\
+
+\f2\b Conclusion
+\f3\b0 \
+The statistical discipline of survival analysis has rapidly evolved from classical nonparametric estimates to highly complex joint modeling and dynamic prediction architectures. By effectively managing censored observations and rigorously simulating time-varying covariate trajectories, these frameworks provide the necessary mathematical rigor to drive modern prognostic modeling and advanced bioinformatics pipelines.\
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f2\b\fs36 \cf0 Literature Review: SHAP-Based Model Interpretation in Oncology\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 Introduction to SHAP and Game Theory
+\f3\b0 \
+As machine learning algorithms achieve unprecedented predictive accuracy in clinical oncology, their complex, "black-box" nature fundamentally limits clinical trust. SHapley Additive exPlanations (SHAP) bridges this gap by providing a mathematically rigorous, model-agnostic framework for interpretable artificial intelligence. Rooted in cooperative game theory, SHAP decomposes a model\'92s output by assigning each input feature a contribution value that reflects its direct impact on the final prediction. Mathematically, an individual prediction is represented as the sum of a baseline expected value and the aggregated SHAP values of all involved features.\
+
+\f2\b Local and Global Interpretability
+\f3\b0 \
+SHAP provides multi-level interpretability that traditional algorithm-specific feature importance metrics lack:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls1\ilvl0
+\f2\b \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Local Explanations:
+\f3\b0  For an individual patient, SHAP "force plots" map the specific direction (positive or negative risk) and magnitude of each clinical or genomic feature, detailing precisely why the algorithm predicted a specific diagnosis or survival outcome for that specific instance.\
+\ls1\ilvl0
+\f2\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Global Explanations:
+\f3\b0  By aggregating individual SHAP values across an entire patient cohort, researchers generate global summary and "beeswarm" plots. These visualizations reveal non-linear relationships, indicating whether changes in biomarker expression exhibit monotonic effects on clinical outcomes, and establishing a theoretically rigorous ranking of overall feature importance. \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 \strokec2 Applications in Cancer Diagnostics and Survival Modeling
+\f3\b0 \
+In modern oncology, SHAP is extensively applied to validate the biological relevance of high-dimensional predictive models. For example, in multi-cancer early detection utilizing transcriptomics, SHAP analyses identify the specific genes driving algorithmic decisions, enabling researchers to correlate top-ranking features with known cancer-associated transcripts. Furthermore, in survival analysis and risk modeling, SHAP is utilized not just for post-hoc explanation, but for dynamic feature engineering. Recent studies predicting rare malignancies like appendix cancer demonstrated that using SHAP values to weight features and capture clinical interactions\'97such as the combined effects of white blood cell counts and chronic disease severity\'97drastically improved the precision of ensemble learning models. By elucidating the directional impact of complex covariates, SHAP effectively translates opaque survival algorithms into transparent, clinically actionable intelligence.\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f1 \cf0 \strokec2 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b \cf0 References
+\f1\b0 \
+Bi, J.-H., Tuo, J.-Y., Xiao, Y.-X., Tang, D.-D., Zhou, X.-H., Jiang, Y.-F., Ji, X.-W., Tan, Y.-T., Yuan, H.-Y., & Xiang, Y.-B. (2023). Observed and relative survival trends of lung cancer: A systematic review of population-based cancer registration data. 
+\f4\i Thoracic Cancer
+\f1\i0 , 
+\f4\i 15
+\f1\i0 , 142\'96151. {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1111/1759-7714.15170"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.1111/1759-7714.15170}} Cited by: 71\
+Meng, F.-T., Jhuang, J.-R., Peng, Y.-T., Chiang, C.-J., Yang, Y.-W., Huang, C.-Y., Huang, K.-P., & Lee, W.-C. (2024). Predicting Lung Cancer Survival to the Future: Population-Based Cancer Survival Modeling Study. 
+\f4\i JMIR Public Health and Surveillance
+\f1\i0 , 
+\f4\i 10
+\f1\i0 , e46737. {\field{\*\fldinst{HYPERLINK "https://doi.org/10.2196/46737"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.2196/46737}} Cited by: 10\
+Sugimura, H., & Yang, P. (2006). Long-term Survivorship in Lung Cancer. 
+\f4\i Chest
+\f1\i0 , 
+\f4\i 129
+\f1\i0 , 1088\'961097. {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1378/chest.129.4.1088"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.1378/chest.129.4.1088}} Cited by: 222\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Hrinivich, W. T., Wang, T., & Wang, C. (2023). Editorial: Interpretable and explainable machine learning models in oncology. 
+\f4\i Frontiers in Oncology
+\f1\i0 , 
+\f4\i 13
+\f1\i0 . {\field{\*\fldinst{HYPERLINK "https://doi.org/10.3389/fonc.2023.1184428"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.3389/fonc.2023.1184428}} Cited by: 19\
+P, D., & C, G. (2022). A systematic review on machine learning and deep learning techniques in cancer survival prediction. 
+\f4\i Progress in Biophysics and Molecular Biology
+\f1\i0 , 
+\f4\i 174
+\f1\i0 , 62\'9671. {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1016/j.pbiomolbio.2022.07.004"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.1016/j.pbiomolbio.2022.07.004}} Cited by: 81\
+Zhang, B., Shi, H., & Wang, H. (2023). Machine Learning and AI in Cancer Prognosis, Prediction, and Treatment Selection: A Critical Approach. 
+\f4\i Journal of Multidisciplinary Healthcare
+\f1\i0 , 
+\f4\i Volume 16
+\f1\i0 , 1779\'961791. {\field{\*\fldinst{HYPERLINK "https://doi.org/10.2147/jmdh.s410301"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.2147/jmdh.s410301}} Cited by: 499\
+Bender, R., Augustin, T., & Blettner, M. (2005). Generating survival times to simulate Cox proportional hazards models. 
+\f4\i Statistics in Medicine
+\f1\i0 . (As cited in Ngwa et al., 2020)\
+Bewick, V., Cheek, L., & Ball, J. (2004). Statistics review 12: Survival analysis. 
+\f4\i Critical Care
+\f1\i0 , 
+\f4\i 8
+\f1\i0 (5), 389\'96394. {\field{\*\fldinst{HYPERLINK "https://www.google.com/search?q=https://doi.org/10.1186/cc2955"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://doi.org/10.1186/cc2955}}\
+Monge, A., et al. (2025). A comparative study of methods for dynamic survival analysis. 
+\f4\i PMC
+\f1\i0 . {\field{\*\fldinst{HYPERLINK "https://pmc.ncbi.nlm.nih.gov/articles/PMC11876041/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://pmc.ncbi.nlm.nih.gov/articles/PMC11876041/}}\
+M., M. (2024). Generating Survival Interpretable Trajectories and Data. 
+\f4\i arXiv preprint
+\f1\i0 , arXiv:2402.12331v1. {\field{\*\fldinst{HYPERLINK "https://arxiv.org/html/2402.12331v1"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://arxiv.org/html/2402.12331v1}}\
+Ngwa, J. S., et al. (2020). Generating Survival Times with Time-Varying Covariates. 
+\f4\i PMC
+\f1\i0 . {\field{\*\fldinst{HYPERLINK "https://pmc.ncbi.nlm.nih.gov/articles/PMC7731987/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://pmc.ncbi.nlm.nih.gov/articles/PMC7731987/}}\
+Ngwa, J. S., et al. (2021). Revisiting methods for modeling longitudinal and survival data. 
+\f4\i BMC Medical Research Methodology
+\f1\i0 , 
+\f4\i 21
+\f1\i0 (1).\
+Stats and R. (2022). What is survival analysis? Examples by hand and in R. 
+\f4\i Stats and R Blog
+\f1\i0 . {\field{\*\fldinst{HYPERLINK "https://statsandr.com/blog/what-is-survival-analysis/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://statsandr.com/blog/what-is-survival-analysis/}}\
+Cooper, A. (2021). A Non-Technical Guide to Interpreting SHAP Analyses. 
+\f4\i Aidan Cooper Blog
+\f1\i0 . {\field{\*\fldinst{HYPERLINK "https://www.aidancooper.co.uk/a-non-technical-guide-to-interpreting-shap-analyses/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://www.aidancooper.co.uk/a-non-technical-guide-to-interpreting-shap-analyses/}}\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f4\i \cf0 Improving appendix cancer prediction with SHAP-based feature engineering
+\f1\i0 . (2025). PubMed Central (PMC). {\field{\*\fldinst{HYPERLINK "https://pmc.ncbi.nlm.nih.gov/articles/PMC12277501/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://pmc.ncbi.nlm.nih.gov/articles/PMC12277501/}}\
+
+\f4\i Interpretable Multi-Cancer Early Detection Using SHAP-Based Feature Attribution
+\f1\i0 . (2025). PubMed Central (PMC). {\field{\*\fldinst{HYPERLINK "https://pmc.ncbi.nlm.nih.gov/articles/PMC12427754/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://pmc.ncbi.nlm.nih.gov/articles/PMC12427754/}}\
+
+\f4\i Machine learning analysis of survival outcomes in breast cancer
+\f1\i0 . (2025). PubMed Central (PMC). {\field{\*\fldinst{HYPERLINK "https://pmc.ncbi.nlm.nih.gov/articles/PMC12246109/"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://pmc.ncbi.nlm.nih.gov/articles/PMC12246109/}}\
+
+\f4\i SHAP-Driven Explainability in Survival Analysis for Predictive Modeling
+\f1\i0 . (2024). CEUR Workshop Proceedings. {\field{\*\fldinst{HYPERLINK "https://ceur-ws.org/Vol-3765/Camera_Ready_Paper-03.pdf"}}{\fldrslt \cf3 \ul \ulc3 \strokec3 https://ceur-ws.org/Vol-3765/Camera_Ready_Paper-03.pdf}}\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \
+}
