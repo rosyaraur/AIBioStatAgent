@@ -1,0 +1,69 @@
+# ==========================================
+# UI & CORE DATA PROCESSING
+# ==========================================
+# Core web application framework for building interactive user dashboards
+streamlit>=1.30.0
+# Fundamental package for vectorized array manipulation and mathematical operations
+numpy>=1.24.0
+# Primary library for tabular data manipulation, cleaning, and transformation
+pandas>=2.0.0
+
+# ==========================================
+# BIOSTATISTICAL MODELING & VISUALIZATION
+# ==========================================
+# Comprehensive data visualization library for rendering statistical graphics and correlation heatmaps
+matplotlib>=3.7.0
+# High-level statistical graphics library built on top of matplotlib for enhanced plotting
+seaborn>=0.12.0
+# Specialized survival analysis library for implementing Kaplan-Meier estimators and Cox Proportional Hazards models
+lifelines>=0.27.0
+
+# ==========================================
+# DATABASE CONNECTIVITY & MANAGEMENT
+# ==========================================
+# SQL toolkit and Object Relational Mapper (ORM) for Python database operations
+sqlalchemy>=2.0.0
+# PostgreSQL database adapter enabling high-performance relational database queries and storage
+psycopg2-binary>=2.9.0
+
+# ==========================================
+# WORKFLOW, ORCHESTRATION & ENVIRONMENT
+# ==========================================
+# Environment variable manager for securely loading API keys from local configuration files
+python-dotenv>=1.0.0
+# Graph-based orchestration framework for coordinating multi-agent task loops and state management
+langgraph>=0.0.20
+
+# ==========================================
+# LANGCHAIN ECOSYSTEM & RAG COMPONENTS
+# ==========================================
+# Core framework infrastructure for chaining language models, prompts, and memory
+langchain>=0.1.0
+# LangChain integration wrapper for locally hosted open-source models via Ollama
+langchain-ollama>=0.1.0
+# LangChain integration wrapper for Google's Gemini generative models
+langchain-google-genai>=0.1.0
+# LangChain integration wrapper for OpenAI and compatible APIs (such as DeepSeek)
+langchain-openai>=0.1.0
+# Vector store integration layer for persisting and querying embeddings in ChromaDB
+langchain-chroma>=0.1.0
+# Integration package for HuggingFace embedding models
+langchain-huggingface>=0.1.0
+# Community-contributed loaders and document processing utilities
+langchain-community>=0.1.0
+# Document parsing library for handling multi-format unstructured files
+unstructured>=0.10.0
+
+# ==========================================
+# EMBEDDINGS & VECTOR DATABASE BACKEND
+# ==========================================
+# Transformer library for generating local dense vector representations (e.g., all-MiniLM-L6-v2)
+sentence-transformers>=2.2.0
+
+# ==========================================
+# GOOGLE GENAI SDK & VALIDATION
+# ==========================================
+# Official Google GenAI SDK for managing advanced tool-calling and chat workflows with Gemini
+google-genai>=1.0.0
+# Data validation and strict schema enforcement library using Python type hints
+pydantic>=2.0.0
